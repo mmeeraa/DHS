@@ -1,0 +1,313 @@
+id,name,entry_type,occupation,street_number,street_name,suburb,telephone_exchange,telephone_number,page,full_address,notes,location,lat,long
+1,Individual 1,individual,NA,64,Dawson st,NA,Nctle,1292,42,"64 Dawson st Newcastle New South Wales, Australia",NA,Newcastle,-32.903658,151.72557
+2,Individual 2,individual,NA,NA,Edith st,NA,Wrtah,332,42,"Edith st Waratah New South Wales, Australia",NA,Waratah,-32.9053611,151.7200058
+3,Individual 3,individual,Storekeeper,11,Union st,Adamstown,Hmltn,612,42,"11 Union st Adamstown New South Wales, Australia",NA,Adamstown,NA,NA
+4,Individual 4,individual,NA,140,Bruce st,Cook's Hill,Nctle,1445,42,"140 Bruce st Cook's Hill New South Wales, Australia",NA,Cook's Hill,NA,NA
+5,Individual 5,individual,Hlth Inspr,NA,NA,Speers Pt,Pt Blroo,71,42,"Speers Pt New South Wales, Australia",Lake Macquarie Shire (employer or administrative affiliation),Speers Pt,-32.9633333,151.6277778
+6,Individual 6,individual,NA,NA,Nelson st,NA,W'end,49,42,"Nelson st Wallsend New South Wales, Australia",Exchange abbreviation slightly unclear,Wallsend,-32.9001268,151.6683551
+7,Individual 7,individual,NA,19,Ravenshaw st,Junction,Nctle,1204,42,"19 Ravenshaw st Junction New South Wales, Australia",NA,Junction,-32.935913,151.7578524
+8,Individual 8,individual,NA,37,Skelton st,NA,Hmltn,86,42,"37 Skelton st Hamilton New South Wales, Australia",NA,Hamilton,-32.9266613,151.7521511
+9,Individual 9,individual,NA,NA,Russell rd,New Lambton,Wrtah,31,42,"Russell rd New Lambton New South Wales, Australia",NA,New Lambton,-32.9229074,151.7116664
+10,Individual 10,individual,Regalia Mfr,37,Watt st,NA,Nctle,1600,42,"37 Watt st Newcastle New South Wales, Australia",NA,Newcastle,-32.9271751,151.7845869
+11,Horler V J & H Ltd,business,Iron & Brass Founders,NA,Parry st,NA,Nctle,1249,42,"Parry st Newcastle New South Wales, Australia",NA,Newcastle,-32.927823,151.7608974
+12,Individual 12,individual,NA,NA,Oxford st,New Lambton,Wrtah,215,42,"Oxford st New Lambton New South Wales, Australia",NA,New Lambton,-32.9261978,151.7144247
+13,Individual 13,individual,Carrier,26,Steele st,NA,Hmltn,926,42,"26 Steele st Hamilton New South Wales, Australia",NA,Hamilton,NA,NA
+14,Individual 14,individual,NA,NA,Military rd,NA,Nctle,102,42,"Military rd Newcastle New South Wales, Australia",NA,Newcastle,-32.9399516,151.7257205
+15,Individual 15,individual,Storekeeper,NA,NA,NA,Hmltn,259,42,"Hamilton New South Wales, Australia",NA,Hamilton,-32.9218075,151.7475763
+16,Individual 16,individual,Cafe,NA,NA,Teralba,Blroo,126,42,"Teralba New South Wales, Australia",NA,Teralba,-32.9625044,151.603542
+17,Individual 17,individual,NA,53,Hanbury st,Mayfield,Wrtah,457,42,"53 Hanbury st Mayfield New South Wales, Australia",NA,Mayfield,-32.8996431,151.733863
+18,HOSPITAL NEWCASTLE,organization,NA,NA,NA,NA,Nctle,66,42,"Newcastle New South Wales, Australia",2 Lines,Newcastle,-32.9011627,151.6854279
+19,HOSPITAL NEWCASTLE,organization,NA,NA,NA,New Lambton,Wrtah,565,42,"New Lambton New South Wales, Australia",Do: Convalescent Home,New Lambton,-32.923626,151.7128175
+20,Hospital Mental,organization,NA,NA,NA,NA,Stktn,8,42,"Stockton New South Wales, Australia",NA,Stockton,-32.9165772,151.7839245
+21,Hospital Newcastle,organization,Matron,NA,NA,NA,Nctle,349,42,"Newcastle New South Wales, Australia",NA,Newcastle,-32.9011627,151.6854279
+22,Hospital,organization,Sec's Office,NA,NA,NA,Nctle,762,42,"Newcastle New South Wales, Australia",NA,Newcastle,-32.9011627,151.6854279
+23,Hostel for Girls,organization,NA,NA,Darby st,NA,Nctle,1514,42,"Darby st Newcastle New South Wales, Australia",NA,Newcastle,-32.9387952,151.7649162
+24,Hotel Bennett,business,NA,NA,Denison st,NA,Hmltn,657,42,"Denison st Hamilton New South Wales, Australia",NA,Hamilton,-32.9249739,151.7454238
+25,Hotel Delany,business,NA,NA,Darby st,NA,Nctle,1627,42,"Darby st Newcastle New South Wales, Australia",NA,Newcastle,-32.9387952,151.7649162
+26,Hotel Kent,business,NA,NA,Cleary & Beaumont sts,NA,Hmltn,773,42,"Cleary & Beaumont sts Hamilton New South Wales, Australia",C W Weiss Propr,Hamilton,NA,NA
+27,Hotel Oxford,business,NA,NA,Hunter st,NA,Nctle,1797,42,"Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.909697800000000,151.7325854
+28,Individual 28,individual,NA,NA,Newcomen st,NA,Nctle,879,42,"Newcomen st Newcastle New South Wales, Australia",NA,Newcastle,-32.9268959,151.7821802
+29,Individual 29,individual,Shipping Agent,NA,Scott st,NA,Nctle,279,42,"Scott st Newcastle New South Wales, Australia",NA,Newcastle,-32.9278862,151.7880611
+30,Individual 30,individual,Nurse,NA,Portland pl,New Lambton,Wrtah,447,42,"Portland pl New Lambton New South Wales, Australia",NA,New Lambton,-32.9248349,151.7133033
+31,Individual 31,individual,NA,25,Crown st,NA,Stktn,7,42,"25 Crown st Stockton New South Wales, Australia",NA,Stockton,-32.9153296,151.782534
+32,Individual 32,individual,NA,19,Laman st,NA,Nctle,546,42,"19 Laman st Newcastle New South Wales, Australia",NA,Newcastle,-32.9295137,151.7675354
+33,Individual 33,individual,Builder,176,Dumaresq st,NA,Hmltn,24,42,"176 Dumaresq st Hamilton New South Wales, Australia",NA,Hamilton,-32.9287781,151.7505434
+34,Individual 34,individual,NA,NA,Parkway av,NA,Nctle,1323,42,"Parkway av Newcastle New South Wales, Australia",NA,Newcastle,-32.9370251,151.7640964
+35,Howard Harris Studios,business,NA,NA,Hunter st,NA,Nctle,113,42,"Hunter st Newcastle New South Wales, Australia",John's Silk Store Bldg,Newcastle,-32.909697800000000,151.7325854
+36,Individual 36,individual,NA,8,Date st,Adamstown,Hmltn,1007,42,"8 Date st Adamstown New South Wales, Australia",NA,Adamstown,-32.9392648,151.7236219
+37,Howard Smith Ltd Newcastle,business,Mng Agents for Aust Steamships Pty Ltd & Caledonian Collieries Ltd,NA,NA,NA,Nctle,1024,42,"Newcastle New South Wales, Australia",2 Lines,Newcastle,-32.9011627,151.6854279
+38,Howard Smith Ltd Newcastle,business,NA,81,King st,NA,Nctle,951,42,"81 King st Newcastle New South Wales, Australia",Do: Manager's Res,Newcastle,-32.9752869,151.645697
+39,Howard Smith Ltd Newcastle,business,NA,NA,NA,NA,Nctle,1709,42,"Newcastle New South Wales, Australia",Do: Assistant Mgr's Res “Terminus Hotel”,Newcastle,-32.9011627,151.6854279
+40,Howard Smith Ltd Newcastle,business,NA,NA,Forfar st,NA,Stktn,153,42,"Forfar st Stockton New South Wales, Australia",Do: Mr P J Ryan,Stockton,-32.9078998,151.781639
+41,Howard Smith Ltd Newcastle,business,NA,1,Thomas st,Hamilton,Hmltn,416,42,"1 Thomas st Hamilton New South Wales, Australia",Do: Mr A W Harvey,Hamilton,-32.9370148,151.747373
+42,Individual 42,individual,NA,NA,Case st,Adamstown,Hmltn,41,42,"Case st Adamstown New South Wales, Australia",NA,Adamstown,NA,NA
+43,Individual 43,individual,NA,NA,Elizabeth st,Mayfield,Wrtah,128,42,"Elizabeth st Mayfield New South Wales, Australia",NA,Mayfield,-32.8920146,151.7357808
+44,Individual 44,individual,Builder,NA,Beaumont st,Merewether,Hmltn,636,42,"Beaumont st Merewether New South Wales, Australia",NA,Merewether,NA,NA
+45,Individual 45,individual,NA,18,High st,NA,Nctle,1662,42,"18 High st Newcastle New South Wales, Australia",NA,Newcastle,-32.8996547,151.6619642
+46,Howes Boot Store,business,NA,136,Hunter st,NA,Nctle,1482,42,"136 Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.9278618,151.7843464
+47,Howes H Keith & Co,business,Chief Agent Sun Insurance Office Ltd,4,Bolton st,NA,Nctle,482,42,"4 Bolton st Newcastle New South Wales, Australia",NA,Newcastle,-32.9280556,151.7830204
+48,Howes H Keith & Co,business,NA,NA,Carrington pd,New Lambton,Wrtah,63,42,"Carrington pd New Lambton New South Wales, Australia",Do: Residence,New Lambton,NA,NA
+49,Individual 49,individual,NA,NA,Darby st,NA,Nctle,611,42,"Darby st Newcastle New South Wales, Australia",NA,Newcastle,-32.9387952,151.7649162
+50,Huddart Parker Ltd,business,NA,NA,cnr Watt & King sts,NA,Nctle,1064,42,"cnr Watt & King sts Newcastle New South Wales, Australia",2 Lines,Newcastle,NA,NA
+51,Huddart Parker Ltd,business,NA,NA,NA,NA,Nctle,356,42,"Newcastle New South Wales, Australia",Do: Mr C B Greaves Mgr Res,Newcastle,-32.9011627,151.6854279
+52,Huddart Parker Ltd,business,NA,NA,NA,NA,Wrtah,111,42,"Waratah New South Wales, Australia",Do: Mr W Tripet Acct Res,Waratah,-32.9079028,151.7264621
+53,Individual 53,individual,Engineer,11,Watt st,NA,Nctle,525,42,"11 Watt st Newcastle New South Wales, Australia",NA,Newcastle,-32.9319022,151.7828658
+54,Individual 54,individual,Stevedore,1,Lemnos pd,NA,Nctle,187,42,"1 Lemnos pd Newcastle New South Wales, Australia",NA,Newcastle,NA,NA
+55,Individual 55,individual,NA,25,Terrace st,NA,Nctle,618,42,"25 Terrace st Newcastle New South Wales, Australia",NA,Newcastle,-32.9157222,151.6261506
+56,Hudson Livingstone & West,business,Stevedores,NA,Bond st & The Dyke,NA,Nctle,237,42,"Bond st & The Dyke Newcastle New South Wales, Australia",NA,Newcastle,NA,NA
+57,Individual 57,individual,NA,NA,Leonard st,Mayfield,Wrtah,151,42,"Leonard st Mayfield New South Wales, Australia",NA,Mayfield,-32.8970922,151.7277293
+58,Individual 58,individual,Rep Sherwin-Williams Co (Paint Mfrs),31,Corona st,NA,Hmltn,329,42,"31 Corona st Hamilton New South Wales, Australia",NA,Hamilton,-32.928156,151.7542921
+59,Individual 59,individual,Consulting Engineer,NA,NA,NA,Nctle,1189,42,"Newcastle New South Wales, Australia",Scottish House,Newcastle,-32.9011627,151.6854279
+60,Individual 60,individual,NA,NA,Queen's rd,New Lambton,Wrtah,235,42,"Queen's rd New Lambton New South Wales, Australia",NA,New Lambton,NA,NA
+61,Individual 61,individual,Surgeon Dentist,46,Beaumont st,NA,Hmltn,899,42,"46 Beaumont st Hamilton New South Wales, Australia",NA,Hamilton,-32.9277981,151.7461055
+62,Individual 62,individual,Surgeon Dentist,121,Beaumont st,NA,Hmltn,114,42,"121 Beaumont st Hamilton New South Wales, Australia",NA,Hamilton,-32.9282571,151.7460475
+63,Individual 63,individual,NA,15,James st,NA,Hmltn,114,42,"15 James st Hamilton New South Wales, Australia",Res,Hamilton,-32.9233514,151.7495324
+64,Individual 64,individual,Carrier,42,Barton st,Mayfield,Wrtah,35,42,"42 Barton st Mayfield New South Wales, Australia",NA,Mayfield,-32.8952232,151.7360064
+65,Individual 65,individual,Mgr Vacuum Oil Co Pty Ltd,1,Tighe st,NA,Wrtah,709,42,"1 Tighe st Waratah New South Wales, Australia",NA,Waratah,-32.9011461,151.7265494
+66,Individual 66,individual,Agent,NA,Bar Beach av,NA,Nctle,794,42,"Bar Beach av Newcastle New South Wales, Australia",NA,Newcastle,-32.9406395,151.7680377
+67,Hughes' Potteries Ltd,business,NA,NA,Hopkins st,Merewether,Nctle,107,42,"Hopkins st Merewether New South Wales, Australia",NA,Merewether,-32.9396341,151.7559815
+68,Individual 68,individual,NA,NA,Neville st,Mayfield,Wrtah,682,42,"Neville st Mayfield New South Wales, Australia",NA,Mayfield,NA,NA
+69,Individual 69,individual,Storekeeper,NA,NA,Broadmeadow,Hmltn,2,42,"Broadmeadow New South Wales, Australia",NA,Broadmeadow,-32.9187639,151.7331195
+70,Individual 70,individual,Furniture Manufacturer,70,Glebe rd,Adamstown,Hmltn,493,42,"70 Glebe rd Adamstown New South Wales, Australia",NA,Adamstown,-32.9345266,151.7276712
+71,Individual 71,individual,Western Assurance Co,21,Newcomen st,NA,Nctle,159,42,"21 Newcomen st Newcastle New South Wales, Australia",NA,Newcastle,-32.9301692,151.7810202
+72,Individual 72,individual,NA,57,Queens rd,New Lambton,Wrtah,664,42,"57 Queens rd New Lambton New South Wales, Australia",NA,New Lambton,-32.9293247,151.7137746
+73,Individual 73,individual,Taxi Propr,NA,Macquarie rd,Junction,Nctle,1223,42,"Macquarie rd Junction New South Wales, Australia",NA,Junction,NA,NA
+74,Individual 74,individual,NA,NA,Ingall Park,Mayfield,Wrtah,116,42,"Ingall Park Mayfield New South Wales, Australia",NA,Mayfield,-32.8973549,151.7482895
+75,Hunter District Water Supply & Sewerage Board,organization,NA,NA,NA,NA,NA,NA,42,NA,See under Water Supply & Sewerage Board; cross-reference only,NA,NA,NA
+76,Hunter Gate & Fence Co,business,NA,NA,The Maitland rd,Mayfield,Wrtah,786,42,"The Maitland rd Mayfield New South Wales, Australia",NA,Mayfield,-32.9017,151.7427416
+77,Individual 77,individual,Manufacturers' Agent,45,Chatham st,NA,Hmltn,1015,42,"45 Chatham st Hamilton New South Wales, Australia",NA,Hamilton,-32.9350085,151.7353083
+78,Individual 78,individual,Upholstering Factory,74,Maitland rd,Islington,Hmltn,968,42,"74 Maitland rd Islington New South Wales, Australia",NA,Islington,-32.9105339,151.7459206
+79,Hunter John & Sons Ltd,business,Boot Store,161,Hunter st,NA,Nctle,544,42,"161 Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.9159206,151.7798994
+80,Hunter John & Sons Ltd,business,NA,NA,Hunter st West,NA,Nctle,947,42,"Hunter st West Newcastle New South Wales, Australia",NA,Newcastle,-32.9237328,151.7556226
+81,Individual 81,individual,NA,20,Helena st,Merewether,Nctle,1971,42,"20 Helena st Merewether New South Wales, Australia",NA,Merewether,NA,NA
+82,Hunter River Starr Bowkett Society Ltd,organization,NA,61,Lindsay st,NA,Hmltn,593,42,"61 Lindsay st Hamilton New South Wales, Australia",NA,Hamilton,-32.9217089,151.7459231
+83,Hunter Shirts Pty,business,Manufacturers,NA,NA,NA,Nctle,891,42,"Newcastle New South Wales, Australia",NA,Newcastle,-32.9011627,151.6854279
+84,Hunter The Stationer Ltd,business,NA,98,Hunter st,NA,Nctle,338,42,"98 Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.9159206,151.7798994
+85,Individual 85,individual,LAB,63,Denison st,NA,Hmltn,903,42,"63 Denison st Hamilton New South Wales, Australia",NA,Hamilton,-32.924855,151.7429106
+86,Husband & Simkus,business,Piano Tuners,88,Mitchell st,Merewether,Nctle,1959,42,"88 Mitchell st Merewether New South Wales, Australia",NA,Merewether,-32.9437645,151.7547647
+87,Individual 87,individual,Cordial Manufacturer,NA,Denison st,NA,Hmltn,50,42,"Denison st Hamilton New South Wales, Australia",NA,Hamilton,-32.9249739,151.7454238
+88,Individual 88,individual,Dental Surgeon,159,Hunter st,NA,Nctle,1127,42,"159 Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.9269044,151.7797658
+89,Individual 89,individual,Printer,NA,NA,New Lambton,Wrtah,83,42,"New Lambton New South Wales, Australia",NA,New Lambton,-32.923626,151.7128175
+90,Individual 90,individual,NA,105,Lindsay st,NA,Hmltn,177,42,"105 Lindsay st Hamilton New South Wales, Australia",NA,Hamilton,-32.9222448,151.7494951
+91,Individual 91,individual,Rep A H Bown & Sons Pty Ltd,136,King st,NA,Nctle,1626,42,"136 King st Newcastle New South Wales, Australia",NA,Newcastle,-32.9753583,151.6459238
+92,Individual 92,individual,NA,351,Hunter st,NA,Nctle,331,42,"351 Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.9266324,151.779459
+93,Individual 93,individual,Jeweller,89,Hunter st,NA,Nctle,709,42,"89 Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.9265546,151.7630504
+94,IXL Radio Service Co,business,NA,105,Maitland rd,Islington,Hmltn,25,42,"105 Maitland rd Islington New South Wales, Australia",NA,Islington,-32.9096989,151.7459916
+95,Ideal Stores Ltd,business,NA,NA,Beaumont st,NA,Hmltn,505,42,"Beaumont st Hamilton New South Wales, Australia",NA,Hamilton,-32.9218075,151.7475763
+96,Ideal Stores Ltd,business,NA,NA,Crown st,NA,Nctle,1624,42,"Crown st Newcastle New South Wales, Australia",NA,Newcastle,-32.9153296,151.782534
+97,Illawarra Fireclay & Brick Co Ltd,business,NA,35,Watt st,NA,Nctle,385,42,"35 Watt st Newcastle New South Wales, Australia",NA,Newcastle,-32.9319022,151.7828658
+98,Iluka Private Hospital,organization,NA,NA,Church st,NA,Nctle,672,42,"Church st Newcastle New South Wales, Australia",NA,Newcastle,-32.9800567,151.6870223
+99,Individual 99,individual,NA,NA,Russell rd,New Lambton,Wrtah,124,42,"Russell rd New Lambton New South Wales, Australia",NA,New Lambton,-32.9229074,151.7116664
+100,Inglis Ltd,business,Tea Merchants,NA,King st,NA,Nctle,410,42,"King st Newcastle New South Wales, Australia",NA,Newcastle,-32.9752869,151.645697
+101,Individual 101,individual,Mgr National Bank,19,Anzac pd,NA,Nctle,1274,42,"19 Anzac pd Newcastle New South Wales, Australia",NA,Newcastle,NA,NA
+102,Individual 102,individual,Storekeeper,72,Bull st,NA,Nctle,1939,42,"72 Bull st Newcastle New South Wales, Australia",NA,Newcastle,-32.9288803,151.7653457
+103,Insurance Office of Australia Ltd,business,NA,57,Hunter st,NA,Nctle,1190,42,"57 Hunter st Newcastle New South Wales, Australia",Street printed as Hunter st The before number 57.,Newcastle,-32.9265546,151.7630504
+104,Insurance Office of Australia Ltd,business,NA,NA,NA,NA,Nctle,1923,42,"Newcastle New South Wales, Australia",Do; R A Cunsdell (District Manager); surname uncertain.,Newcastle,-32.9011627,151.6854279
+105,International Correspondence Schools,organization,NA,8,Watt st,NA,Nctle,326,42,"8 Watt st Newcastle New South Wales, Australia",NA,Newcastle,-32.9271751,151.7845869
+106,Interstate Steamship Co,business,NA,27,Watt st,NA,Nctle,1307,42,"27 Watt st Newcastle New South Wales, Australia",NA,Newcastle,-32.9295341,151.7837299
+107,Interstate Steamship Co,business,NA,NA,NA,NA,Nctle,1308,42,"Newcastle New South Wales, Australia",also Dyke Office,Newcastle,-32.9011627,151.6854279
+108,Individual 108,individual,NA,NA,Church st,NA,Nctle,1455,42,"Church st Newcastle New South Wales, Australia",Eldersfield,Newcastle,-32.9800567,151.6870223
+109,Individual 109,individual,NA,1,O’Mara st,Mayfield E,Wrtah,767,42,"1 O’Mara st Mayfield E New South Wales, Australia",NA,Mayfield E,-32.9027826,151.7472658
+110,Ireland J Ltd,business,NA,NA,Hunter st,NA,Nctle,1010,42,"Hunter st Newcastle New South Wales, Australia",4 lines; Connected with Directors’ Office Secretary & Accountant Sub-Accountant Counting House Grocery Bkng & Forwarding Office; Free & Bonded Warehouse; Produce & Grain Stores; Seeds Tea; Manufacturing Department.,Newcastle,-32.909697800000000,151.7325854
+111,Individual 111,individual,Rep Parsons Bros & Co Pty Ltd,23,Everton s,NA,Hmltn,562,42,"23 Everton s Hamilton New South Wales, Australia",Street suffix appears as s; uncertain.,Hamilton,-32.9273381,151.7474845
+112,Individual 112,individual,NA,59,Crebert st,Mayfield,Wrtah,220,42,"59 Crebert st Mayfield New South Wales, Australia",NA,Mayfield,-32.8947863,151.7400258
+113,Individual 113,individual,Hon Sec NRFL,NA,Crebert st,Mayfield,Wrtah,195,42,"Crebert st Mayfield New South Wales, Australia",Walmarrel; house name spelling uncertain.,Mayfield,-32.8940972,151.7353109
+114,Individual 114,individual,Shopkeeper,120,Lawson st,Hamilton South,Hmltn,979,42,"120 Lawson st Hamilton South New South Wales, Australia",NA,Hamilton South,-32.9354597,151.7469546
+115,Individual 115,individual,NA,NA,Rowland st,Merewether,Nctle,1883,42,"Rowland st Merewether New South Wales, Australia",NA,Merewether,NA,NA
+116,Individual 116,individual,General Carrier,16,Merewether st,Merewether,Nctle,1140,42,"16 Merewether st Merewether New South Wales, Australia",NA,Merewether,-32.9416006,151.7547515
+117,Individual 117,individual,Men’s Outfitters,331,Hunter st,NA,Nctle,322,42,"331 Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.9265546,151.7630504
+118,Individual 118,individual,NA,NA,NA,NA,Wrtah,463,42,"Waratah New South Wales, Australia",Calls after 6 pm ring; alternative number.,Waratah,-32.9079028,151.7264621
+119,Individual 119,individual,NA,NA,Lorna st,NA,Wrtah,463,42,"Lorna st Waratah New South Wales, Australia",NA,Waratah,-32.8961633,151.7190157
+120,Individual 120,individual,Jeweller,197,Hunter st,NA,Nctle,784,42,"197 Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.9266324,151.779459
+121,Individual 121,individual,NA,42,Perkins st,NA,Nctle,1668,42,"42 Perkins st Newcastle New South Wales, Australia",NA,Newcastle,-32.9278935,151.7784861
+122,Individual 122,individual,Fruiterer,689,Hunter st West,NA,Nctle,1213,42,"689 Hunter st West Newcastle New South Wales, Australia",NA,Newcastle,-32.9262834,151.7617433
+123,Jackett Bros Ltd,business,Flour Millers,37,Henry st,Merewthr,Hmltn,825,42,"37 Henry st Merewthr New South Wales, Australia",NA,Merewthr,NA,NA
+124,Jackson Chas B Ltd,business,Trade Assignees,35,Watt st,NA,Nctle,1321,42,"35 Watt st Newcastle New South Wales, Australia",NA,Newcastle,-32.9319022,151.7828658
+125,Individual 125,individual,Storekeeper,NA,Glebe rd,Adamstown,Hmltn,56,42,"Glebe rd Adamstown New South Wales, Australia",NA,Adamstown,-32.9345266,151.7276712
+126,Individual 126,individual,NA,NA,Russell rd,New Lambton,Wrtah,251,42,"Russell rd New Lambton New South Wales, Australia",NA,New Lambton,-32.9229074,151.7116664
+127,James & James,business,Solicitors,16a,Bolton st,NA,Nctle,183,42,"16a Bolton st Newcastle New South Wales, Australia",NA,Newcastle,-32.9271851,151.7833463
+128,Individual 128,individual,Solicitor,13,Terrace st,NA,Nctle,133,42,"13 Terrace st Newcastle New South Wales, Australia",NA,Newcastle,-32.9157222,151.6261506
+129,Individual 129,individual,Builder & Plumber,NA,NA,Broadmeadow,Hmltn,261,42,"Broadmeadow New South Wales, Australia",NA,Broadmeadow,-32.9187639,151.7331195
+130,Individual 130,individual,NA,NA,Woodstock st,Mayfield,Wrtah,537,42,"Woodstock st Mayfield New South Wales, Australia",NA,Mayfield,-32.8892317,151.7354216
+131,Individual 131,individual,Architect,8,Watt st,NA,Nctle,413,42,"8 Watt st Newcastle New South Wales, Australia",NA,Newcastle,-32.9271751,151.7845869
+132,Jecons Robe Salon,business,NA,39,Hunter st,NA,Nctle,1640,42,"39 Hunter st Newcastle New South Wales, Australia",Name spelling uncertain.,Newcastle,-32.9178682,151.782329
+133,JEFFREY H WARATAH TAXI SERVICE,business,NA,34,Bridge st,NA,Wrtah,484,42,"34 Bridge st Waratah New South Wales, Australia",NA,Waratah,-32.9029996,151.7218301
+134,Individual 134,individual,Rep Lewis Berger & Sons (Aus Ltd) Paint Mfrs,NA,Glebe rd,Merewether West,Hmltn,454,42,"Glebe rd Merewether West New South Wales, Australia",NA,Merewether West,NA,NA
+135,Individual 135,individual,NA,NA,Main rd,Charlestown,Hmltn,804,42,"Main rd Charlestown New South Wales, Australia",NA,Charlestown,NA,NA
+136,Jenkins & Lewis,business,NA,160,King st,NA,Nctle,303,42,"160 King st Newcastle New South Wales, Australia",NA,Newcastle,-32.9753583,151.6459238
+137,Jenkins Scalley & Co,business,NA,14,Watt st,NA,Nctle,1955,42,"14 Watt st Newcastle New South Wales, Australia",NA,Newcastle,-32.9295341,151.7837299
+138,Individual 138,individual,NA,86,Henry st,Tighes Hill,Hmltn,63,42,"86 Henry st Tighes Hill New South Wales, Australia",Methodist Parsonage,Tighes Hill,-32.9070612,151.7515452
+139,Individual 139,individual,NA,66,Kemp st,NA,Hmltn,957,42,"66 Kemp st Hamilton New South Wales, Australia",NA,Hamilton,-32.9314979,151.7535502
+140,Individual 140,individual,NA,NA,Maitland rd,Mayfield,Wrtah,786,42,"Maitland rd Mayfield New South Wales, Australia",NA,Mayfield,-32.8986587,151.7387083
+141,Individual 141,individual,Motor Trimmer,34,Denison st,NA,Hmltn,306,42,"34 Denison st Hamilton New South Wales, Australia",Res 41 Parry st; same listing and phone number.,Hamilton,-32.9253518,151.747819
+142,Individual 142,individual,NA,NA,First st,Teralba,Blroo,128,42,"First st Teralba New South Wales, Australia",NA,Teralba,NA,NA
+143,Jerome & Fulton,business,Motor Engrs,67,Hunter st,Wickham,Nctle,663,42,"67 Hunter st Wickham New South Wales, Australia",NA,Wickham,NA,NA
+144,Jesmond Colliery Office,business,NA,NA,Bolton st,NA,Nctle,31,42,"Bolton st Newcastle New South Wales, Australia",NA,Newcastle,-32.9280556,151.7830204
+145,Individual 145,individual,NA,2,Wentworth st,NA,Wrtah,118,42,"2 Wentworth st Waratah New South Wales, Australia",NA,Waratah,NA,NA
+146,Individual 146,individual,NA,NA,Carrington st,NA,W Wlsnd,4,42,"Carrington st West Wallsend New South Wales, Australia",Exchange abbreviation reading uncertain.,West Wallsend,-32.9008111,151.5887171
+147,Individual 147,individual,Taxi Service,36,Kitchener pd,Mayfield,Wrtah,706,42,"36 Kitchener pd Mayfield New South Wales, Australia",NA,Mayfield,NA,NA
+148,Individual 148,individual,NA,NA,Kilgour av,Merewether,Nctle,562,42,"Kilgour av Merewether New South Wales, Australia",NA,Merewether,-32.9430821,151.7637031
+149,Individual 149,individual,NA,84,Church st,NA,Nctle,49,42,"84 Church st Newcastle New South Wales, Australia",NA,Newcastle,-32.9285118,151.7766957
+150,JOHN’S SILK STORE,business,NA,NA,Hunter st,NA,Nctle,1483,42,"Hunter st Newcastle New South Wales, Australia",Connected with Mr R H Davies; Silk Department; Showroom Robes Millinery Lingerie.,Newcastle,-32.909697800000000,151.7325854
+151,JOHN’S SILK STORE,business,NA,84,Church st,NA,Nctle,49,42,"84 Church st Newcastle New South Wales, Australia",Do; John D Res.,Newcastle,-32.9285118,151.7766957
+152,Johnson & Hey,business,Typewriter Agents,NA,Hunter st,NA,Nctle,625,43,"Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.909697800000000,151.7325854
+153,Johnson & O'Neill,business,Solicitors,NA,Hunter st,NA,Nctle,1609,43,"Hunter st Newcastle New South Wales, Australia",Commercial Bank Chambers,Newcastle,-32.909697800000000,151.7325854
+154,Individual 154,individual,Solicitor,38,Bolton st,NA,Nctle,1867,43,"38 Bolton st Newcastle New South Wales, Australia",NA,Newcastle,-32.9271851,151.7833463
+155,Individual 155,individual,Dentist,NA,NA,NA,W Wlsnd,5,43,"West Wallsend New South Wales, Australia",NA,West Wallsend,-32.9025528,151.5830705
+156,Individual 156,individual,NA,37,Porcher st,NA,Hmltn,1019,43,"37 Porcher st Hamilton New South Wales, Australia",NA,Hamilton,NA,NA
+157,Individual 157,individual,'Bus Proprietor,NA,Esplanade,Speers Pt,Blroo,61,43,"Esplanade Speers Pt New South Wales, Australia",NA,Speers Pt,-32.9706869,151.6373622
+158,Individual 158,individual,Motor Service,NA,NA,Young Wallsend,Blroo,130,43,"Young Wallsend New South Wales, Australia",NA,Young Wallsend,NA,NA
+159,Individual 159,individual,Carrier,NA,Thompson rd,Speers Pt,Blroo,40,43,"Thompson rd Speers Pt New South Wales, Australia",NA,Speers Pt,-32.9695911,151.6337813
+160,Johnson I & Co,business,Shirt Mfrs,785,Hunter st West,NA,Nctle,1253,43,"785 Hunter st West Newcastle New South Wales, Australia",NA,Newcastle,-32.9237328,151.7556226
+161,Individual 161,individual,NA,NA,Barker st,NA,Nctle,205,43,"Barker st Newcastle New South Wales, Australia",NA,Newcastle,-32.9310438,151.7796048
+162,Individual 162,individual,NA,NA,NA,Cook's Hill,Nctle,1329,43,"Cook's Hill New South Wales, Australia",“Oriental Hotel”,Cook's Hill,NA,NA
+163,Individual 163,individual,NA,139,Young st,Carrington,Nctle,1891,43,"139 Young st Carrington New South Wales, Australia",NA,Carrington,-32.9176546,151.7664157
+164,Johnson P & Co,business,Clothing Mfrs,183,Darby st,NA,Nctle,891,43,"183 Darby st Newcastle New South Wales, Australia",NA,Newcastle,-32.9358897,151.7676362
+165,Johnson P & Co,business,NA,NA,NA,Belmont,NA,17,43,"Belmont New South Wales, Australia","Do; Res P Johnson; Belmont 17 printed, interpreted as locality and telephone number; exchange not abbreviated separately.",Belmont,-33.036251,151.661073
+166,Individual 166,individual,Dean,NA,Wolfe st,NA,Nctle,250,43,"Wolfe st Newcastle New South Wales, Australia",NA,Newcastle,-32.9310045,151.7785421
+167,Individual 167,individual,Storekeeper,NA,NA,NA,W Wlsnd,3,43,"West Wallsend New South Wales, Australia",NA,West Wallsend,-32.9025528,151.5830705
+168,Individual 168,individual,NA,90,Lawson st,NA,Hmltn,504,43,"90 Lawson st Hamilton New South Wales, Australia",NA,Hamilton,-32.9269036,151.7487115
+169,Individual 169,individual,Rev,47,Parry st,NA,Nctle,240,43,"47 Parry st Newcastle New South Wales, Australia",NA,Newcastle,-32.9227442,151.7522927
+170,Jones & Bowditch,business,Ironfounders,NA,Power st,Islington,Hmltn,272,43,"Power st Islington New South Wales, Australia",NA,Islington,-32.9153784,151.7493018
+171,Individual 171,individual,Baker,NA,NA,Wickham,Hmltn,302,43,"Wickham New South Wales, Australia",NA,Wickham,-32.921278,151.759887
+172,Individual 172,individual,NA,42,Margaret st,Mayfield East,Wrtah,582,43,"42 Margaret st Mayfield East New South Wales, Australia",NA,Mayfield East,-32.9016325,151.7486723
+173,Individual 173,individual,NA,98,Church st,NA,Nctle,778,43,"98 Church st Newcastle New South Wales, Australia",NA,Newcastle,-32.9290258,151.7787392
+174,Individual 174,individual,NA,NA,Crebert st,Mayfield,Wrtah,256,43,"Crebert st Mayfield New South Wales, Australia",NA,Mayfield,-32.8940972,151.7353109
+175,Individual 175,individual,Plumber,79,Dumaresq st,NA,Hmltn,669,43,"79 Dumaresq st Hamilton New South Wales, Australia",NA,Hamilton,-32.9287781,151.7505434
+176,Individual 176,individual,Contractor,80,Steel st,NA,Hmltn,53,43,"80 Steel st Hamilton New South Wales, Australia",NA,Hamilton,-32.923409,151.744081
+177,Individual 177,individual,NA,NA,NA,Adamstown,Hmltn,486,43,"Adamstown New South Wales, Australia",Fairview Service Station,Adamstown,-32.9330845,151.7259522
+178,Individual 178,individual,NA,54,Winship st,NA,Hmltn,150,43,"54 Winship st Hamilton New South Wales, Australia",NA,Hamilton,NA,NA
+179,Individual 179,individual,NA,NA,Robertson st,Carrington,Nctle,570,43,"Robertson st Carrington New South Wales, Australia",“Bryn Hyfrud”; house name spelling uncertain.,Carrington,-32.911341,151.7684368
+180,Individual 180,individual,Motor Body Builder,NA,Gibson st,NA,Nctle,578,43,"Gibson st Newcastle New South Wales, Australia",NA,Newcastle,-32.9288239,151.7699533
+181,Individual 181,individual,Nurse,NA,Lambton rd,NA,Wrtah,52,43,"Lambton rd Waratah New South Wales, Australia",NA,Waratah,-32.905197,151.7236507
+182,Individual 182,individual,Baker,NA,Union st,Adamstown,Hmltn,226,43,"Union st Adamstown New South Wales, Australia",NA,Adamstown,NA,NA
+183,Individual 183,individual,NA,1,Helen st,Merewether,Nctle,273,43,"1 Helen st Merewether New South Wales, Australia",NA,Merewether,-32.9428738,151.7613
+184,Individual 184,individual,Boatbuilder,NA,Darval st,Carrington,Nctle,1795,43,"Darval st Carrington New South Wales, Australia",Surname and street spelling uncertain.,Carrington,NA,NA
+185,Joseph L Pty Ltd,business,NA,NA,Hall st,Cook's Hill,Nctle,872,43,"Hall st Cook's Hill New South Wales, Australia",NA,Cook's Hill,NA,NA
+186,Joyce Biscuits Ltd,business,NA,330,Hunter st West,NA,Nctle,863,43,"330 Hunter st West Newcastle New South Wales, Australia",NA,Newcastle,-32.9258774,151.7608224
+187,Individual 187,individual,NA,NA,Elizabeth st,Mayfield,Wrtah,787,43,"Elizabeth st Mayfield New South Wales, Australia",NA,Mayfield,-32.8920146,151.7357808
+188,Individual 188,individual,General Storekeeper,28,Henry st,Tighe's Hill,Hmltn,68,43,"28 Henry st Tighe's Hill New South Wales, Australia",NA,Tighe's Hill,NA,NA
+189,Individual 189,individual,NA,NA,Kilgour av,NA,Nctle,1530,43,"Kilgour av Newcastle New South Wales, Australia",NA,Newcastle,-32.9430821,151.7637031
+190,Individual 190,individual,Milk Vendor,116,Maitland rd,Mayfield,Wrtah,763,43,"116 Maitland rd Mayfield New South Wales, Australia",NA,Mayfield,-32.893221,151.7309901
+191,Individual 191,individual,NA,125,Kemp st,NA,Hmltn,706,43,"125 Kemp st Hamilton New South Wales, Australia",Surname spelling uncertain.,Hamilton,-32.9314202,151.7536248
+192,Keer's,business,NA,NA,NA,Speers Pt,Blroo,2,43,"Speers Pt New South Wales, Australia",“Speer's Point Hotel”,Speers Pt,-32.9633333,151.6277778
+193,Individual 193,individual,Produce Merchant,101,Parry st,NA,Nctle,1041,43,"101 Parry st Newcastle New South Wales, Australia",NA,Newcastle,-32.9227442,151.7522927
+194,Individual 194,individual,Music Shop,NA,NA,Hamilton,Hmltn,817,43,"Hamilton New South Wales, Australia",NA,Hamilton,-32.9218075,151.7475763
+195,Individual 195,individual,Butcher,NA,Carrington st,NA,W Wlsnd,20,43,"Carrington st West Wallsend New South Wales, Australia",NA,West Wallsend,-32.9008111,151.5887171
+196,Kelly's Garage,business,NA,NA,Bolton st,NA,Nctle,1899,43,"Bolton st Newcastle New South Wales, Australia",(Drewes & Steel),Newcastle,-32.9280556,151.7830204
+197,Individual 197,individual,NA,99,Porcher st,Merewether,Nctle,515,43,"99 Porcher st Merewether New South Wales, Australia",NA,Merewether,NA,NA
+198,Individual 198,individual,Engineer,NA,Watt st,NA,Nctle,388,43,"Watt st Newcastle New South Wales, Australia",Dalgety's Bldg,Newcastle,-32.9271751,151.7845869
+199,Individual 199,individual,NA,NA,Charlestown rd,Adamstown,Hmltn,988,43,"Charlestown rd Adamstown New South Wales, Australia",NA,Adamstown,NA,NA
+200,Individual 200,individual,Carrier,2,Edward st,NA,Wrtah,339,43,"2 Edward st Waratah New South Wales, Australia",NA,Waratah,NA,NA
+201,Individual 201,individual,Radio Mechanic,161,Everton st,Broadmeadow,Hmltn,267,43,"161 Everton st Broadmeadow New South Wales, Australia",NA,Broadmeadow,-32.9263191,151.7406495
+202,Individual 202,individual,NA,NA,NA,NA,Hmltn,459,43,"Hamilton New South Wales, Australia",“Cambridge Hotel”,Hamilton,-32.9218075,151.7475763
+203,Individual 203,individual,NA,20,Bolton st,NA,Nctle,1267,43,"20 Bolton st Newcastle New South Wales, Australia",NA,Newcastle,-32.9271851,151.7833463
+204,Keys & Co Ltd,business,Flour Millers,NA,NA,NA,Hmltn,315,43,"Hamilton New South Wales, Australia",NA,Hamilton,-32.9218075,151.7475763
+205,Individual 205,individual,Paint Rep,5,Curry st,Merewether,Nctle,1767,43,"5 Curry st Merewether New South Wales, Australia",Street spelling uncertain.,Merewether,-32.9501256,151.7535341
+206,Individual 206,individual,NA,137,Everton st,NA,Hmltn,274,43,"137 Everton st Hamilton New South Wales, Australia",NA,Hamilton,-32.9263191,151.7406495
+207,Individual 207,individual,Storekeeper,11,St James rd,New Lambton,Hmltn,619,43,"11 St James rd New Lambton New South Wales, Australia",NA,New Lambton,-32.9329859,151.7198083
+208,Kiddies' Shop The,business,NA,260,Maitland rd,Mayfield,Wrtah,744,43,"260 Maitland rd Mayfield New South Wales, Australia",NA,Mayfield,-32.9002055,151.740401
+209,Individual 209,individual,Commission Agent,75,King st,NA,Nctle,594,43,"75 King st Newcastle New South Wales, Australia",NA,Newcastle,-32.9285569,151.7821279
+210,Individual 210,individual,NA,43,Veda st,NA,Hmltn,254,43,"43 Veda st Hamilton New South Wales, Australia",NA,Hamilton,-32.9260846,151.7452977
+211,Individual 211,individual,NA,29½,Bolton st,NA,Nctle,695,43,"29½ Bolton st Newcastle New South Wales, Australia",NA,Newcastle,-32.9280556,151.7830204
+212,Individual 212,individual,NA,NA,Dixon st,NA,Hmltn,136,43,"Dixon st Hamilton New South Wales, Australia",NA,Hamilton,-32.9242029,151.7424223
+213,Individual 213,individual,Foreman,97,Chinchin st,Islington W,Hmltn,508,43,"97 Chinchin st Islington W New South Wales, Australia",NA,Islington W,NA,NA
+214,Individual 214,individual,Electroplater,87,Gibson st,NA,Nctle,225,43,"87 Gibson st Newcastle New South Wales, Australia",NA,Newcastle,-32.9288239,151.7699533
+215,Individual 215,individual,NA,NA,Bull st,NA,Nctle,1949,43,"Bull st Newcastle New South Wales, Australia",NA,Newcastle,-32.9299681,151.7669762
+216,King Edward Home,organization,SCR Department,NA,Darby st,NA,Nctle,616,43,"Darby st Newcastle New South Wales, Australia",Department abbreviation unclear.,Newcastle,-32.9387952,151.7649162
+217,Individual 217,individual,Mechanic,NA,Telford st,NA,Nctle,1130,43,"Telford st Newcastle New South Wales, Australia",NA,Newcastle,-32.926636,151.7872549
+218,KING'S Blue Taxi Garage,business,NA,NA,Telford st,NA,Nctle,646,43,"Telford st Newcastle New South Wales, Australia",2 Lines,Newcastle,-32.926636,151.7872549
+219,Individual 219,individual,NA,NA,National Park rd,NA,Hmltn,349,43,"National Park rd Hamilton New South Wales, Australia",NA,Hamilton,NA,NA
+220,Individual 220,individual,Builder,NA,Chatham rd,NA,Hmltn,249,43,"Chatham rd Hamilton New South Wales, Australia",NA,Hamilton,-32.922545,151.7376628
+221,Individual 221,individual,NA,NA,Merewether st,Merewether,Nctle,292,43,"Merewether st Merewether New South Wales, Australia",NA,Merewether,-32.941985,151.751503
+222,Individual 222,individual,NA,17,Barton st,Mayfield,Wrtah,337,43,"17 Barton st Mayfield New South Wales, Australia",NA,Mayfield,-32.8923256,151.7365938
+223,Kitchen J & Sons Pty Ltd,business,Soap Manufacturers,NA,George st,Mayfield,Wrtah,57,43,"George st Mayfield New South Wales, Australia",NA,Mayfield,-32.9000134,151.7500723
+224,Kitchen J & Sons Pty Ltd,business,Soap Manufacturers,NA,George st,Mayfield,Wrtah,767,43,"George st Mayfield New South Wales, Australia","After 5 pm Mon to Fri 12 noon Sat ring Wrtah 767; alternate number, address inherited.",Mayfield,-32.9000134,151.7500723
+225,Individual 225,individual,NA,NA,NA,Bar Beach,Nctle,1113,43,"Bar Beach New South Wales, Australia",NA,Bar Beach,-32.938888,151.7683089
+226,Individual 226,individual,Rep Armstrong & Royse Ltd,NA,NA,Broadmeadow,Hmltn,981,43,"Broadmeadow New South Wales, Australia",Branch; company spelling uncertain.,Broadmeadow,-32.9187639,151.7331195
+227,Individual 227,individual,Plumber,NA,Tudor st,NA,Hmltn,255,43,"Tudor st Hamilton New South Wales, Australia",NA,Hamilton,-32.9228662,151.7398294
+228,Individual 228,individual,Refreshment Rooms,252,Maitland rd,Mayfield,Wrtah,425,43,"252 Maitland rd Mayfield New South Wales, Australia",NA,Mayfield,-32.8961384,151.7351028
+229,Individual 229,individual,Surgeon Dentist,NA,Hunter st,NA,Nctle,1227,43,"Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.909697800000000,151.7325854
+230,Individual 230,individual,Surg Dentist,NA,Bolton st,NA,Nctle,536,43,"Bolton st Newcastle New South Wales, Australia",Govt Savings Bank Chambers,Newcastle,-32.9280556,151.7830204
+231,Individual 231,individual,Seedsman,231,Hunter st,NA,Nctle,697,43,"231 Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.9244821,151.7572387
+232,Individual 232,individual,NA,NA,Learmonth st,NA,Hmltn,751,43,"Learmonth st Hamilton New South Wales, Australia",NA,Hamilton,-32.9315241,151.748022
+233,Individual 233,individual,NA,NA,Charlestown rd,New Lambton,Wrtah,524,43,"Charlestown rd New Lambton New South Wales, Australia",NA,New Lambton,-32.9375199,151.6895927
+234,Individual 234,individual,NA,NA,Brett st,N Lambton,Wrtah,511,43,"Brett st N Lambton New South Wales, Australia",NA,N Lambton,-32.9232967,151.7035459
+235,Individual 235,individual,NA,NA,Curzon rd,Lambton,Wrtah,597,43,"Curzon rd Lambton New South Wales, Australia",NA,Lambton,-32.9235525,151.7065979
+236,Individual 236,individual,Grocer,12,Steele st,NA,Nctle,251,43,"12 Steele st Newcastle New South Wales, Australia",NA,Newcastle,NA,NA
+237,Labor Daily,business,NA,NA,Scott st,NA,Nctle,1696,43,"Scott st Newcastle New South Wales, Australia",Business & Advertising,Newcastle,-32.9278862,151.7880611
+238,Labor Daily,business,NA,NA,NA,NA,Nctle,1697,43,"Newcastle New South Wales, Australia",Do; Editorial,Newcastle,-32.9011627,151.6854279
+239,LABOR & INDUSTRY DEPT,organization,NA,12,Bolton st,NA,Nctle,98,43,"12 Bolton st Newcastle New South Wales, Australia",Head Office & Women's Employment Agency 353 King st; shared number,Newcastle,-32.9280556,151.7830204
+240,LABOR & INDUSTRY DEPT,organization,NA,230,Hunter st,NA,Nctle,1401,43,"230 Hunter st Newcastle New South Wales, Australia",Do; Labour Bureau,Newcastle,-32.9265546,151.7630504
+241,Individual 241,individual,NA,14,Janet st,Merewether,Nctle,1491,43,"14 Janet st Merewether New South Wales, Australia",NA,Merewether,-32.9462215,151.749946
+242,Lake Macquarie Shire Council,organization,NA,NA,NA,Speers Pt,Blroo,14,43,"Speers Pt New South Wales, Australia",NA,Speers Pt,-32.9633333,151.6277778
+243,Lake Macquarie Shire Council,organization,NA,NA,NA,Speers Pt,Blroo,56,43,"Speers Pt New South Wales, Australia",Second number in brace,Speers Pt,-32.9633333,151.6277778
+244,Lake Macquarie Shire Council,organization,Shire Engineer,NA,NA,NA,Blroo,14,43,NA,Do,NA,NA,NA
+245,Lake View Estate,business,NA,331,Hunter st,NA,Nctle,322,43,"331 Hunter st Newcastle New South Wales, Australia",Head Office,Newcastle,-32.9265546,151.7630504
+246,Lake View Estate,business,NA,NA,NA,NA,Wrtah,463,43,"Waratah New South Wales, Australia",Calls after 6 pm ring,Waratah,-32.9079028,151.7264621
+247,Individual 247,individual,NA,NA,NA,NA,Nctle,773,43,"Newcastle New South Wales, Australia",Empire Hotel,Newcastle,-32.9011627,151.6854279
+248,Lamb & Boa,business,Public Accountants,NA,Hunter st,NA,Nctle,82,43,"Hunter st Newcastle New South Wales, Australia",Commercial Bank Chambers; Boa spelling uncertain,Newcastle,-32.909697800000000,151.7325854
+249,Individual 249,individual,NA,125,Beaumont st,NA,Hmltn,667,43,"125 Beaumont st Hamilton New South Wales, Australia",Surgery & Res 26 Tudor st,Hamilton,-32.9282571,151.7460475
+250,Individual 250,individual,NA,NA,Esplanade,Speers Pt,Blroo,15,43,"Esplanade Speers Pt New South Wales, Australia",NA,Speers Pt,-32.9706869,151.6373622
+251,Individual 251,individual,NA,NA,Albert st,Speers Pt,Blroo,72,43,"Albert st Speers Pt New South Wales, Australia",NA,Speers Pt,-32.9628465,151.624997
+252,Individual 252,individual,NA,NA,Hebburn st,NA,Hmltn,37,43,"Hebburn st Hamilton New South Wales, Australia",NA,Hamilton,-32.9277989,151.7558284
+253,Individual 253,individual,Hardware Merchant,33,Tudor st,NA,Hmltn,674,43,"33 Tudor st Hamilton New South Wales, Australia",NA,Hamilton,-32.9242968,151.7488498
+254,LANE & TREWARTHA Ltd,business,Grocers,108,Hunter st,NA,Nctle,1067,43,"108 Hunter st Newcastle New South Wales, Australia",2 lines,Newcastle,-32.9159206,151.7798994
+255,Individual 255,individual,NA,20,Kitchener pd,NA,Nctle,177,43,"20 Kitchener pd Newcastle New South Wales, Australia",NA,Newcastle,NA,NA
+256,Lane Henry (Aus) Ltd,business,NA,NA,Clyde st,Newtown,Hmltn,218,43,"Clyde st Newtown New South Wales, Australia",NA,Newtown,NA,NA
+257,Lane Henry (Aus) Ltd,business,NA,NA,NA,NA,Hmltn,97,43,"Hamilton New South Wales, Australia",Do; After 5 p.m. call; Hmltn printed in full line,Hamilton,-32.9218075,151.7475763
+258,Individual 258,individual,Painter,18,Northumberland st,Maryville,Hmltn,999,43,"18 Northumberland st Maryville New South Wales, Australia",NA,Maryville,-32.9114943,151.7537617
+259,Individual 259,individual,NA,NA,Havelock st,Mayfield,Wrtah,789,43,"Havelock st Mayfield New South Wales, Australia",NA,Mayfield,-32.8977985,151.7437991
+260,Lang Wood & Co Ltd,business,Auctioneers & Estate Agents,2,Thorn st,NA,Nctle,296,43,"2 Thorn st Newcastle New South Wales, Australia",Connected with Mr F A Cadell Secretary; Mr H E Miller Sales & Letting Depts,Newcastle,-32.9276335,151.7803354
+261,Individual 261,individual,Launch Propr,13,Hebburn st,NA,Hmltn,323,43,"13 Hebburn st Hamilton New South Wales, Australia",NA,Hamilton,-32.9277989,151.7558284
+262,Individual 262,individual,NA,NA,Crebert st,Mayfield,Wrtah,27,43,"Crebert st Mayfield New South Wales, Australia",NA,Mayfield,-32.8940972,151.7353109
+263,Langwill F & H,business,Agents,NA,Bolton st,NA,Nctle,31,43,"Bolton st Newcastle New South Wales, Australia",NA,Newcastle,-32.9280556,151.7830204
+264,Individual 264,individual,NA,143,Crebert st,Mayfield,Wrtah,12,43,"143 Crebert st Mayfield New South Wales, Australia",NA,Mayfield,-32.8948806,151.7382871
+265,Larke H J & Co,business,NA,665,Hunter st West,NA,Nctle,684,43,"665 Hunter st West Newcastle New South Wales, Australia",NA,Newcastle,-32.9267655,151.7631350
+266,Individual 266,individual,Dentist,NA,Hunter st W,NA,Nctle,640,43,"Hunter st W Newcastle New South Wales, Australia",NA,Newcastle,-32.9159206,151.7798994
+267,Individual 267,individual,Dentist,NA,Tudor st,NA,Hmltn,431,43,"Tudor st Hamilton New South Wales, Australia",NA,Hamilton,-32.9228662,151.7398294
+268,Individual 268,individual,NA,40,Dawson st,Cook's Hill,Nctle,81,43,"40 Dawson st Cook's Hill New South Wales, Australia",NA,Cook's Hill,NA,NA
+269,Individual 269,individual,Arcadia Billiard Saloon,11,Newcomen st,NA,Nctle,286,43,"11 Newcomen st Newcastle New South Wales, Australia",NA,Newcastle,-32.9301692,151.7810202
+270,Individual 270,individual,NA,NA,Scott st,NA,Nctle,180,43,"Scott st Newcastle New South Wales, Australia",NA,Newcastle,-32.9278862,151.7880611
+271,Individual 271,individual,NA,130,King st,NA,Nctle,804,43,"130 King st Newcastle New South Wales, Australia",NA,Newcastle,-32.9284601,151.7683246
+272,Laverty & Co,business,Produce Merchants,NA,Steele st,NA,Nctle,127,43,"Steele st Newcastle New South Wales, Australia",NA,Newcastle,NA,NA
+273,Individual 273,individual,Hairdresser,NA,Hunter st,NA,Nctle,249,43,"Hunter st Newcastle New South Wales, Australia",Initial O uncertain,Newcastle,-32.909697800000000,151.7325854
+274,Lawrence & Hanson Electrical Co Ltd The,business,NA,26,Hunter st,NA,Nctle,1914,43,"26 Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.9178682,151.782329
+275,Individual 275,individual,Pawnbroker,244,King st West,NA,Nctle,258,43,"244 King st West Newcastle New South Wales, Australia",NA,Newcastle,-32.9264598,151.759629
+276,Individual 276,individual,NA,27,Helen st,Merewether,Nctle,1207,43,"27 Helen st Merewether New South Wales, Australia",NA,Merewether,-32.9430111,151.7575928
+277,Individual 277,individual,NA,NA,Denison st,NA,Hmltn,209,43,"Denison st Hamilton New South Wales, Australia",NA,Hamilton,-32.9249739,151.7454238
+278,Individual 278,individual,Carrier,36,Veda st East,NA,Hmltn,650,43,"36 Veda st East Hamilton New South Wales, Australia",NA,Hamilton,NA,NA
+279,Individual 279,individual,NA,111,Bruce st,Cook's Hill,Nctle,1179,43,"111 Bruce st Cook's Hill New South Wales, Australia",NA,Cook's Hill,NA,NA
+280,Lazer's Bizzy Bazaar,business,NA,95,Hunter st,NA,Nctle,1689,43,"95 Hunter st Newcastle New South Wales, Australia",NA,Newcastle,-32.9266324,151.779459
+281,Individual 281,individual,NA,130,Macquarie st,Merewether,Hmltn,61,43,"130 Macquarie st Merewether New South Wales, Australia",NA,Merewether,-32.9427541,151.7366778
+282,Individual 282,individual,Grocer,NA,Regent st,New Lambton,Wrtah,218,43,"Regent st New Lambton New South Wales, Australia",NA,New Lambton,-32.923626,151.7128175
+283,Individual 283,individual,NA,NA,Moate st,Georgetown,Wrtah,73,43,"Moate st Georgetown New South Wales, Australia",NA,Georgetown,-32.9083085,151.7282301
+284,Individual 284,individual,Footwear Specialist,121,Beaumont st,NA,Hmltn,127,43,"121 Beaumont st Hamilton New South Wales, Australia",NA,Hamilton,-32.9282571,151.7460475
+285,Individual 285,individual,NA,43,Military rd,NA,Nctle,1419,43,"43 Military rd Newcastle New South Wales, Australia",NA,Newcastle,-32.9399516,151.7257205
+286,Individual 286,individual,NA,139,Maitland rd,Mayfield,Wrtah,481,43,"139 Maitland rd Mayfield New South Wales, Australia",NA,Mayfield,-32.9015203,151.7421579
+287,Individual 287,individual,NA,22,Hanbury st,NA,Wrtah,119,43,"22 Hanbury st Waratah New South Wales, Australia",NA,Waratah,NA,NA
+288,Individual 288,individual,NA,NA,Carlisle st,NA,Stktn,87,43,"Carlisle st Stockton New South Wales, Australia",NA,Stockton,NA,NA
+289,Individual 289,individual,NA,NA,Stewart av,NA,Hmltn,823,43,"Stewart av Hamilton New South Wales, Australia",NA,Hamilton,-32.9277412,151.7571584
+290,Individual 290,individual,NA,NA,Lambton rd,New Lambton,Wrtah,613,43,"Lambton rd New Lambton New South Wales, Australia",NA,New Lambton,-32.9241752,151.7302394
+291,Individual 291,individual,NA,17,Anzac Parade,NA,Nctle,639,43,"17 Anzac Parade Newcastle New South Wales, Australia",NA,Newcastle,-32.9332414,151.7753506
+292,Individual 292,individual,Mgr Hillside Colliery,NA,Railway st,Merewether,Hmltn,540,43,"Railway st Merewether New South Wales, Australia",NA,Merewether,-32.9390724,151.7561741
+293,Individual 293,individual,NA,NA,Dumaresq st,NA,Hmltn,775,43,"Dumaresq st Hamilton New South Wales, Australia",NA,Hamilton,-32.928072,151.7457063
+294,Individual 294,individual,Manufacturers' Agent,158,King st,NA,Nctle,310,43,"158 King st Newcastle New South Wales, Australia",NA,Newcastle,-32.9753583,151.6459238
+295,Individual 295,individual,Nurse,NA,Hubbard st,Islington,Hmltn,224,43,"Hubbard st Islington New South Wales, Australia",NA,Islington,-32.9118921,151.7445744
+296,Individual 296,individual,NA,NA,NA,NA,W Wlsnd,18,43,"West Wallsend New South Wales, Australia",Northumberland Hotel; surname uncertain,West Wallsend,-32.9025528,151.5830705
+297,Individual 297,individual,NA,4a,Barker st,NA,Nctle,513,43,"4a Barker st Newcastle New South Wales, Australia",NA,Newcastle,-32.9310438,151.7796048
+298,Leslie J A & Co,business,Tailors,1c,Newcomen st,NA,Nctle,721,43,"1c Newcomen st Newcastle New South Wales, Australia",NA,Newcastle,-32.9284702,151.7816433
+299,Individual 299,individual,NA,50,Gordon av,NA,Hmltn,721,43,"50 Gordon av Hamilton New South Wales, Australia",NA,Hamilton,-32.9256874,151.7512257
+300,Individual 300,individual,NA,NA,NA,Wickham,Nctle,317,43,"Wickham New South Wales, Australia",NA,Wickham,-32.921278,151.759887
+301,Individual 301,individual,NA,65,Kemp st,NA,Hmltn,1008,43,"65 Kemp st Hamilton New South Wales, Australia",NA,Hamilton,-32.933409,151.756555
+302,Individual 302,individual,NA,3,Curry st,Merewether,Nctle,1503,43,"3 Curry st Merewether New South Wales, Australia",NA,Merewether,-32.9502708,151.7536104
+303,Individual 303,individual,Tobacconist,149,King st,NA,Nctle,283,43,"149 King st Newcastle New South Wales, Australia",NA,Newcastle,-32.9753583,151.6459238
+304,Individual 304,individual,NA,NA,Denison st,NA,Hmltn,149,43,"Denison st Hamilton New South Wales, Australia",NA,Hamilton,-32.9249739,151.7454238
+305,Individual 305,individual,Secretary,NA,NA,NA,Nctle,599,43,"Newcastle New South Wales, Australia",Union Lodge No 4 MUIOOF; abbreviation uncertain,Newcastle,-32.9011627,151.6854279
+306,Individual 306,individual,NA,NA,Stewart av,NA,Hmltn,725,43,"Stewart av Hamilton New South Wales, Australia",NA,Hamilton,-32.9277412,151.7571584
+307,Individual 307,individual,NA,39,Mitchell st,NA,Stktn,18,43,"39 Mitchell st Stockton New South Wales, Australia",NA,Stockton,-32.9166657,151.7840888
+308,Individual 308,individual,Estate Agent,8,Roslyn av,Islington,Hmltn,622,43,"8 Roslyn av Islington New South Wales, Australia",NA,Islington,-32.9152149,151.7525342
+309,Individual 309,individual,NA,NA,Crebert st,Mayfield,Wrtah,213,43,"Crebert st Mayfield New South Wales, Australia",Res,Mayfield,-32.8940972,151.7353109
+310,Individual 310,individual,NA,88,Barton st,Mayfield,Wrtah,173,43,"88 Barton st Mayfield New South Wales, Australia",NA,Mayfield,-32.8923256,151.7365938
+311,Individual 311,individual,NA,NA,Carrington st,Mayfield,Wrtah,324,43,"Carrington st Mayfield New South Wales, Australia",NA,Mayfield,-32.8970254,151.746084
+312,Individual 312,individual,Commercial Traveller,156,Broadmeadow rd,Broadmeadow,Hmltn,315,43,"156 Broadmeadow rd Broadmeadow New South Wales, Australia",NA,Broadmeadow,-32.9210561,151.7348707
